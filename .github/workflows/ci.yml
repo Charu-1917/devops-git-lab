@@ -1,0 +1,8 @@
+name: Food CI
+on: [push]
+jobs: 
+ ci:
+   runs-on: ubuntu-latest
+    steps:
+     -uses: action/checkout@v4
+      -run: python -m py_complie q2-food-service/food_api.py

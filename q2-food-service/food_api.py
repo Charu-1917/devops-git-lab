@@ -1,0 +1,1 @@
+print('Food API OK')
